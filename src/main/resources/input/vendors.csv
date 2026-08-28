@@ -1,0 +1,3 @@
+login_externe;nom_organisation;personne_morale;civilite;nom;prenom;mail
+1234560;ORGANISATION_TEST_PLA;0;M;Einstein;Albert;albert@test.com
+1234561;ORGANISATION_TEST_PLA;0;M;Curie;Marie;marie@test.com;;
